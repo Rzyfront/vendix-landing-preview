@@ -164,3 +164,40 @@ body {
 .swiper-pagination-bullet-active {
   background-color: var(--primary-color) !important;
 }
+
+/* ==============================
+   Responsive Adjustments (Mobile)
+   - Compact overall UI ~25%
+   - Carousel text reduced ~35%
+============================== */
+@media (max-width: 576px) {
+  /* General font sizing + slight line-height tightening */
+  body { font-size: 0.9rem; }
+  h1, .display-4 { font-size: calc(2.5rem * 0.75); line-height: 1.15; }
+  h2 { font-size: calc(2rem * 0.78); line-height: 1.2; }
+  h3 { font-size: calc(1.75rem * 0.8); }
+
+  /* Hero section spacing (original p-5 ~3rem) */
+  .p-5, .py-5 { padding: 2.25rem !important; }
+  .mb-4 { margin-bottom: 1.25rem !important; }
+
+  /* Feature cards tighter padding & text */
+  #features .card { padding: 0.75rem !important; }
+  #features .card-title { font-size: 1.05rem; }
+  #features .card-text { font-size: 0.85rem; line-height: 1.3; }
+
+  /* Navbar adjustments */
+  .custom-navbar { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+  .custom-navbar .navbar-brand span { font-size: 0.95rem; }
+  .custom-navbar .nav-link { font-size: 0.85rem; padding: 0.35rem 0.5rem; }
+
+  /* Carousel caption compacting */
+  .carousel-caption { padding: 1.1rem; }
+  .carousel-message { font-size: 2.3rem; } /* 3.5rem * 0.65 ≈ 2.275 */
+  .carousel-subtitle { font-size: 1rem; max-width: 90%; }
+  .carousel-caption .btn { padding: 0.55rem 1.2rem; font-size: 0.85rem; }
+  .carousel-caption .btn + .btn { margin-left: 0.6rem !important; }
+
+  /* Footer */
+  .footer { padding-top: 1.2rem !important; padding-bottom: 1.2rem !important; font-size: 0.75rem; }
+}
